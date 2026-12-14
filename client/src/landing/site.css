@@ -3340,8 +3340,9 @@ img {
 /* full-width white footer; rounded top where it meets the purple demo section */
 .ft-panel {
   position: relative;
-  padding: 72px max(56px, calc((100% - 1300px) / 2)) 28px;
+  padding: 60px max(32px, calc((100% - 1640px) / 2)) 24px;
   border-radius: 44px 44px 0 0;
+  container-type: inline-size; /* lets the wordmark size itself to the footer */
   background: radial-gradient(ellipse 50% 50% at 100% 0%, rgba(237, 233, 254, 0.9), transparent 70%), #fff;
   color: #1b0f3a;
   overflow: hidden;
@@ -3444,9 +3445,10 @@ img {
 .ft-word {
   display: flex;
   justify-content: center;
-  margin: 56px 0 0;
+  margin: 44px 0 0;
   color: #efe9ff;
-  font: 900 clamp(4rem, 18.5vw, 22rem) / 0.82 var(--display);
+  /* sized from the footer width so all 7 letters always fit */
+  font: 900 19.6cqw / 0.82 var(--display);
   letter-spacing: -0.02em;
   overflow: hidden;
   user-select: none;
@@ -4082,7 +4084,7 @@ img {
     gap: 30px;
   }
   .ft-word {
-    font-size: 17vw;
+    font-size: 19.6cqw;
   }
   .cookie {
     left: 12px;
