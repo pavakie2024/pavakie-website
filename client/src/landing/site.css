@@ -3335,15 +3335,13 @@ img {
    Footer
    ========================================================== */
 .ft {
-  padding: 0 14px 14px;
   background: var(--brand);
 }
+/* full-width white footer; rounded top where it meets the purple demo section */
 .ft-panel {
   position: relative;
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 64px 56px 28px;
-  border-radius: 40px;
+  padding: 72px max(56px, calc((100% - 1300px) / 2)) 28px;
+  border-radius: 44px 44px 0 0;
   background: radial-gradient(ellipse 50% 50% at 100% 0%, rgba(237, 233, 254, 0.9), transparent 70%), #fff;
   color: #1b0f3a;
   overflow: hidden;
@@ -3446,9 +3444,9 @@ img {
 .ft-word {
   display: flex;
   justify-content: center;
-  margin: 50px 0 0;
+  margin: 56px 0 0;
   color: #efe9ff;
-  font: 900 clamp(4rem, 16.5vw, 17rem) / 0.82 var(--display);
+  font: 900 clamp(4rem, 18.5vw, 22rem) / 0.82 var(--display);
   letter-spacing: -0.02em;
   overflow: hidden;
   user-select: none;
@@ -4076,12 +4074,9 @@ img {
   .dm-form {
     grid-template-columns: 1fr;
   }
-  .ft {
-    padding: 0 8px 8px;
-  }
   .ft-panel {
     padding: 40px 20px 22px;
-    border-radius: 28px;
+    border-radius: 28px 28px 0 0;
   }
   .ft-top {
     gap: 30px;
