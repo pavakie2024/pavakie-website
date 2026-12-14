@@ -48,7 +48,7 @@ export const LEGAL_PAGES = {
       { h: "Why we use it" },
       { p: "We use the details you submit only to reply to your request, arrange a demo and follow up on it. Our legal basis is your consent, which you give by ticking the box on the form. We do not sell your data, use it for advertising, or add you to a newsletter." },
       { h: "Who we share it with" },
-      { p: "Form submissions are emailed to our support inbox, which runs on Google Workspace, and a copy is stored in our database on Google Firebase (Google Cloud). Only the Pavakie team can access them. Our website is hosted on Google Firebase Hosting. These service providers process data on our behalf and may be located outside India. We do not share your data with anyone else unless the law requires it." },
+      { p: "Form submissions are emailed to our support inbox, which runs on Google Workspace, where only the Pavakie team can access them. Our website is hosted by Hostinger. These service providers process data on our behalf and may be located outside India. We do not share your data with anyone else unless the law requires it." },
       { h: "How long we keep it" },
       { p: "We keep demo requests for as long as needed to respond and follow up, and for no more than 24 months afterwards, unless you become a customer or ask us to delete them sooner." },
       { h: "Your rights" },
