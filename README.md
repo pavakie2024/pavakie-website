@@ -21,6 +21,10 @@ npm run dev        # site on http://localhost:5173 (or next free port), API on :
 To send real emails locally, set `SMTP_PASS` in your shell before `npm run dev`.
 Without it the form answers with "please email support@pavakie.com".
 
+## Before pushing
+
+Hostinger serves the committed `client/dist`, so run `npm run build` and commit `client/dist` with every site change.
+
 ## Hostinger settings (Websites → Web Apps)
 
 | Setting         | Value                                   |
