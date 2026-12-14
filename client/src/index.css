@@ -1,0 +1,22 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+}
+body {
+  font-family: system-ui, sans-serif;
+  color: #0b0b10;
+  background: #ffffff;
+}
+
+/* Simple utility pages (status, 404) */
+.container { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
+.container h1 { margin: 0 0 8px; }
+.card { background: #fff; border: 1px solid #e3e1ea; border-radius: 12px; padding: 20px; margin: 24px 0; }
+pre { background: #f6f3ff; padding: 12px; border-radius: 8px; overflow: auto; }
+.err { color: #c0262d; }
+.container a { color: #7c3aed; }
